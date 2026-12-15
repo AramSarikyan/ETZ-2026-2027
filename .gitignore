@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+._*
+
+# Редакторы
+.vscode/
+.idea/
+
+# Python (если есть)
+__pycache__/
+*.pyc
+
+# Arduino/PlatformIO (если есть)
+build/
+.pio/
+
+# Временные файлы
+*.tmp
+*.log
